@@ -1,0 +1,196 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.typed-static {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+:root {
+  --text-color-primaria: white;
+  --body-color: #000000;
+  --main-color: #1d1c1c;
+  --color-react: #2282ef;
+  --color-node: #007423;
+  --font-family-menu: "Inter", sans-serif;
+  --font-family-h1-menu: "Share Tech Mono", sans-serif;
+  --font-family-text: "Space Mono", sans-serif;
+  --font-family-h2: "Source Code Pro", sans-serif;
+}
+
+body {
+  background-color: var(--body-color);
+}
+
+#particles-js {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: #0f0f0f;
+}
+
+main {
+  max-width: 1446px;
+  margin: auto;
+  background-color: var(--main-color);
+}
+
+.sections {
+  font-family: var(--font-family-h2);
+  padding-bottom: 5px;
+  border-bottom: var(--text-color-primaria) solid 5px;
+  font-size: 36px;
+  max-width: 1275px;
+  width: 95%;
+}
+
+/* ----------------------------HEADER---------------------------- */
+
+#header {
+  background-image: url(".//images/backgrounds/backgrounHeader.svg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 868px;
+
+  .menu {
+    /* background-color: red; */
+    padding-top: 50px;
+    font-family: var(--font-family-menu);
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    color: var(--text-color-primaria);
+    align-items: end;
+
+    li {
+      font-size: 20px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    li a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .nome {
+      font-size: 25px;
+      font-weight: 750;
+    }
+  }
+
+  .text-container {
+    color: var(--text-color-primaria);
+    text-align: center;
+    margin-top: 240px;
+    font-style: normal;
+    padding: 0 30px;
+    font-weight: 100;
+    height: 205px;
+  }
+
+  .titulo {
+    font-size: 58px;
+    font-family: var(--font-family-h1-menu);
+  }
+
+  .paragrafo {
+    display: block;
+    font-family: var(--font-family-text);
+    font-size: 24px;
+    font-style: italic;
+    margin-top: 80px;
+  }
+
+  .text-container .react {
+    color: var(--color-react);
+  }
+
+  .text-container .node {
+    color: var(--color-node);
+  }
+}
+
+/* ----------------------------SOBRE MIM---------------------------- */
+#sobre_mim {
+  margin-bottom: 5000px;
+  margin-top: 80px;
+  color: var(--text-color-primaria);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .sobre_mim-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 60px;
+    max-width: 1275px;
+    width: 95%;
+  }
+
+  .accordion-title {
+    cursor: pointer;
+    margin-top: 30px;
+    user-select: none;
+  }
+
+  .accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+  }
+
+  .accordion-content.active {
+    max-height: 1000px;
+  }
+  .sobre_mim-text-container {
+    font-family: var(--font-family-text);
+    font-size: 20px;
+    max-width: 680px;
+
+    h3 {
+      margin-top: 50px;
+    }
+  }
+
+  figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 500px;
+    margin-top: 30px;
+  }
+
+  figcaption {
+    margin-top: 30px;
+    font-family: var(--font-family-text);
+    font-size: 20px;
+    text-align: center;
+    max-width: 661px;
+  }
+
+  img {
+    max-width: 369px;
+  }
+
+  .curriculo {
+    margin-top: 25px;
+    padding: 15px;
+    font-size: 35px;
+
+    color: inherit;
+    font-family: var(--font-family-h1-menu);
+  }
+}
